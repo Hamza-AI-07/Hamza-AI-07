@@ -54,7 +54,7 @@ const hamza: Engineer = {
   name: "Muhammad Hamza",
   roles: ["AI Engineer", "Software Engineer"],
   location: "Lahore, Pakistan 🇵🇰",
-  experience: { years: 1.5, core: "ASP.NET Core Web APIs" },
+  experience: { years: 1.5+, core: "ASP.NET Core Web APIs" },
   now: {
     study: "MPhil AI @ PUCIT (CGPA 3.55)",
     seeking: "AI Engineer / Software Engineer roles"
