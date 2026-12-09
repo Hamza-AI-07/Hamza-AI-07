@@ -16,7 +16,8 @@
     <animate attributeName="y" from="0" to="300" dur="4.5s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="30" y="46" font-family="monospace" font-size="12" fill="#7dffb2">● FLAGSHIP · PRIVATE · DEMO ON REQUEST</text>
+  <circle cx="35" cy="42" r="4" fill="#ffbd2e"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="48" y="46" font-family="monospace" font-size="12" fill="#ffbd2e">IN PROGRESS · FLAGSHIP · PRIVATE</text>
   <text x="30" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">AI Video Analytics Platform</text>
   <text x="30" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#c9d0f0">A suite of computer-vision modules for CCTV monitoring, tied together by an alert engine</text>
   <text x="30" y="127" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#c9d0f0">(priorities, incident merging, escalation, audit log) and a command-centre dashboard.</text>
