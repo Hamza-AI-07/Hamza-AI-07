@@ -66,7 +66,8 @@ const hamza: Engineer = {
   focus: [
     "LLMs, AI Agents & RAG Systems",
     "Fine-tuning (PEFT / LoRA) & Model Training",
-    "Computer Vision & Generative AI",
+    "Computer Vision, GANs & Multimodal (CLIP, BLIP-2)",
+    "Time-Series & Sequence Models (LSTM, GRU, T5)",
     "Secure Web APIs (ASP.NET Core, FastAPI)",
     "AI Automation & Workflows"
   ],
@@ -100,7 +101,8 @@ const hamza: Engineer = {
 - 📚 **RAG systems**: retrieval-augmented assistants grounded in documents, with search, ranking and source-backed answers
 - ⚙️ **AI automation**: workflows that connect LLMs, APIs, email / SMS and business systems to remove manual work
 - 👁️ **Computer vision**: detection, tracking and medical imaging with PyTorch, YOLO and OpenCV
-- 🧠 **Deep learning & GenAI**: Transformers, ViT / Swin, CycleGAN, LSTM / GRU time-series models
+- 🧠 **Deep learning & GenAI**: CNNs, ResNet, ViT / Swin, GANs and advanced neural networks, plus CLIP, BLIP, BLIP-2 and InstructBLIP used, fine-tuned and explored
+- ⏱️ **Time-series & sequence models**: RNN, LSTM, GRU, BiLSTM, CNN+LSTM and T5-family transformers for sensor and sequence data
 - 🎛️ **Model training & fine-tuning**: training and adapting models end to end, including parameter-efficient fine-tuning (PEFT, LoRA)
 - 🔐 **ASP.NET Core Web APIs** (1.5 years): secure, scalable REST backends with Clean Architecture, Okta auth, RBAC, JWT, validation and audit logging
 - 📱 **End-to-end products**: ML models wrapped in APIs, dashboards and mobile apps
@@ -126,7 +128,15 @@ const hamza: Engineer = {
 
 ### 🔬 AI & Computer Vision
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/YOLO-00BFFF?style=flat" alt="YOLO" /> <img src="https://img.shields.io/badge/GANs-8e44ad?style=flat" alt="GANs" /> <img src="https://img.shields.io/badge/XGBoost-1c7ed6?style=flat" alt="XGBoost" /> <img src="https://img.shields.io/badge/LSTM%20%2F%20GRU-d35400?style=flat" alt="LSTM / GRU" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/YOLO-00BFFF?style=flat" alt="YOLO" /> <img src="https://img.shields.io/badge/CNN-c0392b?style=flat" alt="CNN" /> <img src="https://img.shields.io/badge/ResNet-e67e22?style=flat" alt="ResNet" /> <img src="https://img.shields.io/badge/ViT-5b6cff?style=flat" alt="ViT" /> <img src="https://img.shields.io/badge/Swin%20Transformer-2980b9?style=flat" alt="Swin Transformer" /> <img src="https://img.shields.io/badge/GANs-8e44ad?style=flat" alt="GANs" /> <img src="https://img.shields.io/badge/CycleGAN-9b59b6?style=flat" alt="CycleGAN" /> <img src="https://img.shields.io/badge/Advanced%20Neural%20Networks-16a085?style=flat" alt="Advanced Neural Networks" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI" />
+
+### ⏱️ Time-Series & Sequence Models
+
+<img src="https://img.shields.io/badge/RNN-d35400?style=flat" alt="RNN" /> <img src="https://img.shields.io/badge/LSTM-d35400?style=flat" alt="LSTM" /> <img src="https://img.shields.io/badge/GRU-d35400?style=flat" alt="GRU" /> <img src="https://img.shields.io/badge/BiLSTM-d35400?style=flat" alt="BiLSTM" /> <img src="https://img.shields.io/badge/CNN%20%2B%20LSTM-e67e22?style=flat" alt="CNN + LSTM" /> <img src="https://img.shields.io/badge/T5%20Family%20Transformers-5b6cff?style=flat" alt="T5 Family Transformers" /> <img src="https://img.shields.io/badge/Time--Series%20Forecasting-2c3e50?style=flat" alt="Time-Series Forecasting" /> <img src="https://img.shields.io/badge/Sequence%20Modelling-2c3e50?style=flat" alt="Sequence Modelling" />
+
+### 🖼️ Vision-Language & Multimodal (used, fine-tuned & explored)
+
+<img src="https://img.shields.io/badge/CLIP-16a085?style=flat" alt="CLIP" /> <img src="https://img.shields.io/badge/BLIP-1abc9c?style=flat" alt="BLIP" /> <img src="https://img.shields.io/badge/BLIP--2-1abc9c?style=flat" alt="BLIP-2" /> <img src="https://img.shields.io/badge/InstructBLIP-27ae60?style=flat" alt="InstructBLIP" /> <img src="https://img.shields.io/badge/CLIP%20%2B%20GPT--2-2ecc71?style=flat" alt="CLIP + GPT-2" /> <img src="https://img.shields.io/badge/Image%20Captioning-34495e?style=flat" alt="Image Captioning" /> <img src="https://img.shields.io/badge/Image--Text%20Retrieval-34495e?style=flat" alt="Image-Text Retrieval" />
 
 ### ⚙️ Backend & APIs
 
