@@ -112,7 +112,7 @@ const hamza: Engineer = {
 | When | Role | Where |
 |------|------|-------|
 | Jul 2026 – Dec 2026 | **Software Engineer**: Everest HRM (.NET, Angular, PostgreSQL), TeleRadiology | Zin Technologies, Lahore |
-| Jul 2025 – Feb 2026 | **Backend Software Developer**: REST APIs, Stripe, Twilio, FastAPI | Quantum Softech, Lahore |
+| Jul 2025 – Feb 2026 | **Backend Software Developer**: worked on **Nafuu**, **CopayHealth** and **DudeMeds**. REST APIs (ASP.NET / .NET Web API, FastAPI), Stripe, Twilio SMS and email automation | Quantum Softech, Lahore |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
