@@ -27,6 +27,7 @@
 <div align="center">
   <a href="https://www.linkedin.com/in/mrhamza07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mhamza.aipro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/923071880106"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-5b6cff?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
   <a href="#-experience"><img src="https://img.shields.io/badge/Experience-8a4fbf?style=flat-square" alt="Experience" /></a>
 </div>
@@ -224,6 +225,7 @@ const hamza: Engineer = {
 <div align="center">
   <a href="https://www.linkedin.com/in/mrhamza07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mhamza.aipro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/923071880106"><img src="https://img.shields.io/badge/WhatsApp-%2B92%20307%201880106-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +92 307 1880106" /></a>
   <a href="https://github.com/Hamza-AI-07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
