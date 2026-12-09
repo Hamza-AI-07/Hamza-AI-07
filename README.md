@@ -39,7 +39,7 @@
 > AI Engineer who also ships backends. I build intelligent systems end to end: models, retrieval and agents on one side, secure and scalable ASP.NET Core and FastAPI services on the other. Ranked 1st in my BS-IT cohort, now doing an MPhil in AI at PUCIT after working as a Software Engineer at Zin Technologies.
 
 <div align="center">
-  <img src="https://img.shields.io/badge/EXPERIENCE-1.5%20YEARS-5b6cff?style=for-the-badge&labelColor=161b22" alt="1.5 years experience" />
+  <img src="https://img.shields.io/badge/EXPERIENCE-1.5%2B%20YEARS-5b6cff?style=for-the-badge&labelColor=161b22" alt="1.5+ years experience" />
   <img src="https://img.shields.io/badge/MPHIL%20AI-CGPA%203.55-8a4fbf?style=for-the-badge&labelColor=161b22" alt="MPhil AI, CGPA 3.55" />
   <img src="https://img.shields.io/badge/BS--IT%20RANK-1ST-2ecc71?style=for-the-badge&labelColor=161b22" alt="1st in BS-IT" /></div>
 
@@ -54,7 +54,7 @@ const hamza: Engineer = {
   name: "Muhammad Hamza",
   roles: ["AI Engineer", "Software Engineer"],
   location: "Lahore, Pakistan 🇵🇰",
-  experience: { years: 1.5+, core: "ASP.NET Core Web APIs" },
+  experience: { years: "1.5+", core: "ASP.NET Core Web APIs" },
   now: {
     study: "MPhil AI @ PUCIT (CGPA 3.55)",
     seeking: "AI Engineer / Software Engineer roles"
@@ -96,7 +96,7 @@ const hamza: Engineer = {
 - 🧠 **Deep learning & GenAI**: CNNs, ResNet, ViT / Swin, GANs and advanced neural networks, plus CLIP, BLIP, BLIP-2 and InstructBLIP used, fine-tuned and explored
 - ⏱️ **Time-series & sequence models**: RNN, LSTM, GRU, BiLSTM, CNN+LSTM and T5-family transformers for sensor and sequence data
 - 🎛️ **Model training & fine-tuning**: training and adapting models end to end, including parameter-efficient fine-tuning (PEFT, LoRA)
-- 🔐 **ASP.NET Core Web APIs** (1.5 years): secure, scalable REST backends with Clean Architecture, Okta auth, RBAC, JWT, validation and audit logging
+- 🔐 **ASP.NET Core Web APIs** (1.5+ years): secure, scalable REST backends with Clean Architecture, Okta auth, RBAC, JWT, validation and audit logging
 - 📱 **End-to-end products**: ML models wrapped in APIs, dashboards and mobile apps
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
