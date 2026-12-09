@@ -1,15 +1,14 @@
-<!-- Profile README for github.com/Hamza-AI-07
-     Repo must be named exactly: Hamza-AI-07/Hamza-AI-07 (public) -->
+<!-- Profile README for github.com/Hamza-AI-07 -->
 
 <!-- ===== Animated waving banner ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Muhammad+Hamza&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI+Engineer+%7C+Backend+Developer&descSize=22&descAlignY=60" alt="Muhammad Hamza banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Muhammad+Hamza&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI+Engineer+%7C+Backend+Developer&descSize=22&descAlignY=58" alt="Muhammad Hamza banner" width="100%" />
 </div>
 
 <!-- ===== Typing animation ===== -->
 <div align="center">
   <a href="https://github.com/Hamza-AI-07">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7B8CFF&center=true&vCenter=true&width=780&lines=AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Generative+AI;Backend+Developer+%C2%B7+ASP.NET+Core+%C2%B7+FastAPI;MPhil+AI+Candidate+%40+PUCIT;Building+AI+that+ships%2C+not+just+demos" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7B8CFF&center=true&vCenter=true&width=780&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Generative+AI;LLMs+%C2%B7+AI+Agents+%C2%B7+RAG+Systems+%C2%B7+AI+Automation;Backend+Developer+%C2%B7+ASP.NET+Core+%C2%B7+FastAPI;MPhil+AI+Candidate+%40+PUCIT;Building+AI+that+ships%2C+not+just+demos" alt="Typing SVG" />
   </a>
 </div>
 
@@ -19,12 +18,20 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Hamza-AI-07&label=PROFILE+VIEWS&color=5b6cff&style=for-the-badge" alt="profile views" />
   <img src="https://img.shields.io/github/followers/Hamza-AI-07?label=FOLLOWERS&style=for-the-badge&color=8a4fbf&labelColor=555" alt="followers" />
+  <img src="https://img.shields.io/github/stars/Hamza-AI-07?label=TOTAL+STARS&style=for-the-badge&color=f1c40f&labelColor=555" alt="stars" />
   <img src="https://img.shields.io/badge/OPEN%20TO%20OPPORTUNITIES-YES-2ecc71?style=for-the-badge&labelColor=555" alt="open to opportunities" />
 </div>
 
 <br/>
 
----
+<div align="center">
+  <a href="https://www.linkedin.com/in/mrhamza07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mhamza.aipro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-5b6cff?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
+  <a href="#-experience"><img src="https://img.shields.io/badge/Experience-8a4fbf?style=flat-square" alt="Experience" /></a>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
 ## 👨‍💻 About Me
 
@@ -41,6 +48,8 @@ const hamza = {
   currently: "Software Engineer Intern @ Zin Technologies",
   focus: [
     "Computer Vision (YOLO, ViT, Swin)",
+    "LLMs, AI Agents & RAG Systems",
+    "AI Automation & Workflows",
     "Generative AI (Transformers, GANs)",
     "Secure REST APIs (ASP.NET Core, FastAPI)"
   ],
@@ -55,27 +64,53 @@ const hamza = {
 </tr>
 </table>
 
-### What I Do Best
+### 🌱 Right Now
 
-- 👁️ **Computer vision** – detection, tracking and medical imaging with PyTorch, YOLO and OpenCV
-- 🧠 **Deep learning & GenAI** – Transformers, ViT / Swin, CycleGAN, LSTM / GRU time-series models
-- 🔐 **Secure backends** – Clean Architecture, Okta auth, RBAC, JWT, validation and audit logging
-- 📱 **End-to-end products** – ML models wrapped in APIs, dashboards and mobile apps
+| | |
+|---|---|
+| 🔭 **Working on** | Everest HRM and TeleRadiology at Zin Technologies |
+| 🏫 **Building** | EduCore, a multi-tenant school management system (.NET 10, Next.js) |
+| 📚 **Studying** | MPhil in Artificial Intelligence, PUCIT |
+| 💬 **Ask me about** | LLMs, AI agents, RAG, AI automation, computer vision, PyTorch, ASP.NET Core, Clean Architecture, Okta / RBAC |
+| ⚡ **Fun fact** | I once trained a CycleGAN to turn MRI scans into CT scans |
 
----
+### 🎯 What I Do Best
+
+- 🤖 **LLMs & AI agents**: tool-using agents and chatbots that reason over your data and take actions
+- 📚 **RAG systems**: retrieval-augmented assistants grounded in documents, with search, ranking and source-backed answers
+- ⚙️ **AI automation**: workflows that connect LLMs, APIs, email / SMS and business systems to remove manual work
+- 👁️ **Computer vision**: detection, tracking and medical imaging with PyTorch, YOLO and OpenCV
+- 🧠 **Deep learning & GenAI**: Transformers, ViT / Swin, CycleGAN, LSTM / GRU time-series models
+- 🔐 **Secure backends**: Clean Architecture, Okta auth, RBAC, JWT, validation and audit logging
+- 📱 **End-to-end products**: ML models wrapped in APIs, dashboards and mobile apps
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
 ## 💼 Experience
 
 | When | Role | Where |
 |------|------|-------|
-| Jul 2026 – Present | **Software Engineer Intern** – Everest HRM (.NET, Angular, PostgreSQL), TeleRadiology | Zin Technologies, Lahore |
-| Jul 2025 – Feb 2026 | **Junior Software Developer** – REST APIs, Stripe, Twilio, FastAPI | Quantum Softech, Lahore |
+| Jul 2026 – Present | **Software Engineer Intern**: Everest HRM (.NET, Angular, PostgreSQL), TeleRadiology | Zin Technologies, Lahore |
+| Jul 2025 – Feb 2026 | **Junior Software Developer**: REST APIs, Stripe, Twilio, FastAPI | Quantum Softech, Lahore |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
 ## 🚀 Core Expertise
 
 <div align="center">
+
+**LLMs, Agents, RAG & Automation**
+
+<img src="https://img.shields.io/badge/LLMs-7b8cff?style=for-the-badge&logo=openai&logoColor=white" alt="LLMs" />
+<img src="https://img.shields.io/badge/AI%20Agents-8a4fbf?style=for-the-badge" alt="AI Agents" />
+<img src="https://img.shields.io/badge/RAG-2ecc71?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-e67e22?style=for-the-badge" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/AI%20Automation-0A66C2?style=for-the-badge" alt="AI Automation" />
+<br/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/Transformers-5b6cff?style=for-the-badge" alt="Transformers" />
+<img src="https://img.shields.io/badge/Vector%20Search-c0392b?style=for-the-badge" alt="Vector Search" />
+<img src="https://img.shields.io/badge/CLIP%20%C2%B7%20BLIP--2-16a085?style=for-the-badge" alt="CLIP and BLIP-2" />
 
 **AI / ML**
 
@@ -95,34 +130,34 @@ const hamza = {
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
 ## 🔥 Featured Projects
 
 <div align="center">
-  <a href="https://github.com/Hamza-AI-07/ViT-SwimTransformer-Resnet-PreTrained-FineTune-Xray-Dataset-Comparison">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hamza-AI-07&repo=ViT-SwimTransformer-Resnet-PreTrained-FineTune-Xray-Dataset-Comparison&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="X-ray classification" />
-  </a>
-  <a href="https://github.com/Hamza-AI-07/Lahore-High-Court-Judgements-Search-Engine">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hamza-AI-07&repo=Lahore-High-Court-Judgements-Search-Engine&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Lahore High Court search engine" />
-  </a>
-  <a href="https://github.com/Hamza-AI-07/MRI-CT-CycleGAN">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hamza-AI-07&repo=MRI-CT-CycleGAN&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="MRI to CT CycleGAN" />
-  </a>
+  <img src="./assets/flagship.svg" alt="AI Video Analytics Platform: face recognition, ANPR, fire and smoke, intrusion, behaviour, overspeed, camera tamper, alert engine and command centre" width="100%" />
 </div>
 
-<details>
-<summary><b>More projects</b></summary>
+<br/>
 
-- 🧑‍💼 **Sentinel AI** – real-time face recognition and access monitoring (SCRFD + ArcFace, FastAPI, React)
-- 🅿️ **Smart Car Parking System** – free/occupied slot detection from aerial video (YOLO, OpenCV, live dashboard)
-- 🏋️ **FormCoach** – real-time exercise form coaching on Android (Kotlin, Jetpack Compose, BlazePose)
-- 📈 **Sensor-Based HAR** – 2.8M-sample dataset, RNN / LSTM / GRU / BiLSTM / CNN+LSTM, 95%+ accuracy
-- 🏫 **EduCore** *(in progress)* – multi-tenant school management system (.NET 10, EF Core, PostgreSQL, Next.js)
+<div align="center">
+  <img src="./assets/card-sentinel.svg" alt="Sentinel AI" width="49%" />
+  <img src="./assets/card-parking.svg" alt="Smart Parking Analytics" width="49%" />
+</div>
+<div align="center">
+  <img src="./assets/card-formcoach.svg" alt="FormCoach" width="49%" />
+  <a href="https://github.com/Hamza-AI-07/Lahore-High-Court-Judgements-Search-Engine"><img src="./assets/card-lhc.svg" alt="Lahore High Court Search Engine" width="49%" /></a>
+</div>
+<div align="center">
+  <a href="https://github.com/Hamza-AI-07/ViT-SwimTransformer-Resnet-PreTrained-FineTune-Xray-Dataset-Comparison"><img src="./assets/card-xray.svg" alt="X-ray classification: ViT vs Swin vs ResNet152" width="49%" /></a>
+  <a href="https://github.com/Hamza-AI-07/MRI-CT-CycleGAN"><img src="./assets/card-cyclegan.svg" alt="MRI to CT translation with CycleGAN" width="49%" /></a>
+</div>
 
-</details>
+<p align="center"><sub>Cards with a green dot link to open-source code. The purple ones are private (client or research work): happy to walk through a demo on request.</sub></p>
 
----
+**Also built:** 📈 Sensor-based activity recognition (2.8M samples, RNN / LSTM / GRU / BiLSTM / CNN+LSTM, 95%+ accuracy) · 🏫 EduCore, a multi-tenant school management system with JWT, RBAC and audit log (.NET 10, EF Core, PostgreSQL, Next.js, in progress) · 🖼️ BLIP-2, InstructBLIP and CLIP + GPT-2 captioning notebooks
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
 ## 📊 GitHub Stats
 
@@ -135,7 +170,19 @@ const hamza = {
   <img src="https://streak-stats.demolab.com?user=Hamza-AI-07&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
 </div>
 
----
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hamza-AI-07&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Hamza-AI-07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
 ## 🐍 Contribution Snake
 
@@ -149,17 +196,22 @@ const hamza = {
 
 <!-- Generated by .github/workflows/snake.yml every 12 hours. -->
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
 ## 🎓 Certifications
 
 <div align="center">
+  <img src="https://img.shields.io/badge/DataCamp-AI%20Engineer%20for%20Developers%20Associate-03EF62?style=for-the-badge&logo=datacamp&logoColor=black" alt="DataCamp AI Engineer for Developers Associate" />
+  <br/>
+  <img src="https://img.shields.io/badge/DataCamp-LLM%20Concepts-03EF62?style=for-the-badge&logo=datacamp&logoColor=black" alt="DataCamp Large Language Models Concepts" />
+  <img src="https://img.shields.io/badge/DataCamp-Intermediate%20Git-03EF62?style=for-the-badge&logo=datacamp&logoColor=black" alt="DataCamp Intermediate Git" />
+  <br/>
   <img src="https://img.shields.io/badge/Microsoft-Azure%20AI%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Fundamentals" />
   <img src="https://img.shields.io/badge/ITS-Data%20Analytics-5b6cff?style=for-the-badge" alt="ITS Data Analytics" />
-  <img src="https://img.shields.io/badge/Google-Crash%20Course%20on%20Python-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Crash Course on Python" />
+  <a href="https://coursera.org/verify/Q2212VQ2ZKDV"><img src="https://img.shields.io/badge/Google-Crash%20Course%20on%20Python-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Crash Course on Python (verify)" /></a>
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
 ## 📫 Let's Connect
 
@@ -167,6 +219,12 @@ const hamza = {
   <a href="https://www.linkedin.com/in/mrhamza07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mhamza.aipro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Hamza-AI-07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=7B8CFF&center=true&vCenter=true&width=600&lines=Open+to+AI+%2F+ML+and+backend+opportunities;Let's+build+something+great+together+%F0%9F%9A%80" alt="closing line" />
 </div>
 
 <br/>
