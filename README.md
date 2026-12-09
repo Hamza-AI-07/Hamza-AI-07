@@ -18,7 +18,7 @@
 <p align="center">
   <b>Muhammad Hamza</b> (<code>Hamza-AI-07</code>) is an <b>AI Engineer and Software Engineer from Lahore, Pakistan</b>,<br/>
   building <b>LLM applications, AI agents, RAG systems, computer vision models</b> and <b>ASP.NET Core Web APIs</b>.<br/>
-  MPhil in Artificial Intelligence at PUCIT (University of the Punjab).
+  MPhil in Artificial Intelligence at PUCIT (University of the Punjab) · <a href="https://www.linkedin.com/in/mrhamza07">Muhammad Hamza on LinkedIn</a>
 </p>
 
 <!-- ===== Badge row ===== -->
