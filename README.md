@@ -44,9 +44,9 @@
 
 <br/>
 
-<table>
-<tr>
-<td width="62%">
+<div align="center">
+  <img src="./assets/dev-scene.svg" alt="Animated scene: a developer coding with an AI agent, a training curve and live API logs on three monitors" width="100%" />
+</div>
 
 ```ts
 const hamza: Engineer = {
@@ -74,13 +74,6 @@ const hamza: Engineer = {
   ship(idea) { return idea.build().test().deploy(); }
 };
 ```
-
-</td>
-<td width="38%" align="center">
-  <img src="./assets/hero.svg" alt="Animated terminal: whoami, dotnet run, python agent, git push" width="100%" />
-</td>
-</tr>
-</table>
 
 ### 🌱 Right Now
 
