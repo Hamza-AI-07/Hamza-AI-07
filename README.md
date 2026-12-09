@@ -2,13 +2,13 @@
 
 <!-- ===== Animated waving banner ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Muhammad+Hamza&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI+Engineer+%7C+Backend+Developer&descSize=22&descAlignY=58" alt="Muhammad Hamza banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Muhammad+Hamza&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI+Engineer+%2F+Software+Engineer&descSize=22&descAlignY=58" alt="Muhammad Hamza banner" width="100%" />
 </div>
 
 <!-- ===== Typing animation ===== -->
 <div align="center">
   <a href="https://github.com/Hamza-AI-07">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7B8CFF&center=true&vCenter=true&width=780&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Generative+AI;LLMs+%C2%B7+AI+Agents+%C2%B7+RAG+Systems+%C2%B7+AI+Automation;Fine-tuning+%C2%B7+PEFT+%C2%B7+LoRA+%C2%B7+Model+Training;Backend+Developer+%C2%B7+ASP.NET+Core+Web+APIs+%C2%B7+FastAPI;MPhil+AI+Candidate+%40+PUCIT;Building+AI+that+ships%2C+not+just+demos" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7B8CFF&center=true&vCenter=true&width=780&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Generative+AI;LLMs+%C2%B7+AI+Agents+%C2%B7+RAG+Systems+%C2%B7+AI+Automation;Fine-tuning+%C2%B7+PEFT+%C2%B7+LoRA+%C2%B7+Model+Training;Software+Engineer+%C2%B7+ASP.NET+Core+Web+APIs+%C2%B7+FastAPI;MPhil+AI+Candidate+%40+PUCIT;Building+AI+that+ships%2C+not+just+demos" alt="Typing SVG" />
   </a>
 </div>
 
@@ -51,12 +51,12 @@
 ```ts
 const hamza: Engineer = {
   name: "Muhammad Hamza",
-  roles: ["AI Engineer", "Backend Developer"],
+  roles: ["AI Engineer", "Software Engineer"],
   location: "Lahore, Pakistan 🇵🇰",
   experience: { years: 1.5, core: "ASP.NET Core Web APIs" },
   now: {
     study: "MPhil AI @ PUCIT (CGPA 3.55)",
-    seeking: "AI Engineer / Backend Developer roles"
+    seeking: "AI Engineer / Software Engineer roles"
   },
   previously: "Software Engineer @ Zin Technologies",
   ranked: "1st in BS-IT cohort (CGPA 3.62)",
