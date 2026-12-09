@@ -35,33 +35,50 @@
 
 ## 👨‍💻 About Me
 
+> AI Engineer who also ships backends. I build intelligent systems end to end: models, retrieval and agents on one side, secure and scalable ASP.NET Core and FastAPI services on the other. Ranked 1st in my BS-IT cohort, now doing an MPhil in AI at PUCIT after an internship at Zin Technologies.
+
+<div align="center">
+  <img src="https://img.shields.io/badge/EXPERIENCE-1.5%20YEARS-5b6cff?style=for-the-badge&labelColor=161b22" alt="1.5 years experience" />
+  <img src="https://img.shields.io/badge/MPHIL%20CGPA-3.55-8a4fbf?style=for-the-badge&labelColor=161b22" alt="MPhil CGPA 3.55" />
+  <img src="https://img.shields.io/badge/BS--IT%20RANK-1ST-2ecc71?style=for-the-badge&labelColor=161b22" alt="1st in BS-IT" />
+  <img src="https://img.shields.io/badge/SENSOR%20DATASET-2.8M%20SAMPLES-e67e22?style=for-the-badge&labelColor=161b22" alt="2.8M samples" />
+</div>
+
+<br/>
+
 <table>
 <tr>
 <td width="62%">
 
-```js
-const hamza = {
-  title: "AI Engineer & Backend Developer",
-  experience: "1.5 years building ASP.NET Core Web APIs",
-  education: "MPhil AI @ PUCIT (CGPA 3.55)",
-  ranked: "1st in BS-IT cohort (CGPA 3.62)",
+```ts
+const hamza: Engineer = {
+  name: "Muhammad Hamza",
+  roles: ["AI Engineer", "Backend Developer"],
   location: "Lahore, Pakistan 🇵🇰",
-  currently: "Software Engineer Intern @ Zin Technologies",
+  experience: { years: 1.5, core: "ASP.NET Core Web APIs" },
+  now: {
+    study: "MPhil AI @ PUCIT (CGPA 3.55)",
+    seeking: "AI Engineer / Backend Developer roles"
+  },
+  previously: "Software Engineer Intern @ Zin Technologies",
+  ranked: "1st in BS-IT cohort (CGPA 3.62)",
+  languages: ["Python", "C#", "TypeScript", "C++", "Kotlin"],
   focus: [
-    "Computer Vision (YOLO, ViT, Swin)",
     "LLMs, AI Agents & RAG Systems",
-    "Model Training, Fine-tuning, PEFT & LoRA",
-    "AI Automation & Workflows",
-    "Generative AI (Transformers, GANs)",
-    "Secure REST APIs (ASP.NET Core, FastAPI)"
+    "Fine-tuning (PEFT / LoRA) & Model Training",
+    "Computer Vision & Generative AI",
+    "Secure Web APIs (ASP.NET Core, FastAPI)",
+    "AI Automation & Workflows"
   ],
-  philosophy: "Ship models and APIs that work in production."
+  principles: ["Clean Architecture", "SOLID", "Ship what works"],
+  openToWork: true,
+  ship(idea) { return idea.build().test().deploy(); }
 };
 ```
 
 </td>
 <td width="38%" align="center">
-  <img src="./assets/hero.svg" alt="animated neural network" width="100%" />
+  <img src="./assets/hero.svg" alt="Animated terminal: whoami, dotnet run, python agent, git push" width="100%" />
 </td>
 </tr>
 </table>
@@ -70,7 +87,8 @@ const hamza = {
 
 | | |
 |---|---|
-| 🔭 **Working on** | Everest HRM and TeleRadiology at Zin Technologies |
+| 🔭 **Looking for** | AI Engineer, LLM / agent and ASP.NET Core backend roles |
+| 🕘 **Previously** | Software Engineer Intern at Zin Technologies: Everest HRM and TeleRadiology |
 | 🏫 **Building** | EduCore, a multi-tenant school management system (.NET 10, Next.js) |
 | 📚 **Studying** | MPhil in Artificial Intelligence, PUCIT |
 | 💬 **Ask me about** | LLMs, fine-tuning (PEFT / LoRA), AI agents, RAG, AI automation, computer vision, PyTorch, ASP.NET Core Web APIs, Clean Architecture, Okta / RBAC |
@@ -93,7 +111,7 @@ const hamza = {
 
 | When | Role | Where |
 |------|------|-------|
-| Jul 2026 – Present | **Software Engineer Intern**: Everest HRM (.NET, Angular, PostgreSQL), TeleRadiology | Zin Technologies, Lahore |
+| Jul 2026 – Dec 2026 | **Software Engineer Intern**: Everest HRM (.NET, Angular, PostgreSQL), TeleRadiology | Zin Technologies, Lahore |
 | Jul 2025 – Feb 2026 | **Junior Software Developer**: REST APIs, Stripe, Twilio, FastAPI | Quantum Softech, Lahore |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
