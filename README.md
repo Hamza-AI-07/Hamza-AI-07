@@ -40,7 +40,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/EXPERIENCE-1.5%20YEARS-5b6cff?style=for-the-badge&labelColor=161b22" alt="1.5 years experience" />
-  <img src="https://img.shields.io/badge/MPHIL%20CGPA-3.55-8a4fbf?style=for-the-badge&labelColor=161b22" alt="MPhil CGPA 3.55" />
+  <img src="https://img.shields.io/badge/MPHIL%20AI-CGPA%203.55-8a4fbf?style=for-the-badge&labelColor=161b22" alt="MPhil AI, CGPA 3.55" />
   <img src="https://img.shields.io/badge/BS--IT%20RANK-1ST-2ecc71?style=for-the-badge&labelColor=161b22" alt="1st in BS-IT" /></div>
 
 <br/>
