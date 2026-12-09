@@ -8,7 +8,7 @@
 <!-- ===== Typing animation ===== -->
 <div align="center">
   <a href="https://github.com/Hamza-AI-07">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7B8CFF&center=true&vCenter=true&width=780&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Generative+AI;LLMs+%C2%B7+AI+Agents+%C2%B7+RAG+Systems+%C2%B7+AI+Automation;Backend+Developer+%C2%B7+ASP.NET+Core+%C2%B7+FastAPI;MPhil+AI+Candidate+%40+PUCIT;Building+AI+that+ships%2C+not+just+demos" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7B8CFF&center=true&vCenter=true&width=780&lines=Hi+there%2C+I'm+Hamza+%F0%9F%91%8B;AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Generative+AI;LLMs+%C2%B7+AI+Agents+%C2%B7+RAG+Systems+%C2%B7+AI+Automation;Fine-tuning+%C2%B7+PEFT+%C2%B7+LoRA+%C2%B7+Model+Training;Backend+Developer+%C2%B7+ASP.NET+Core+Web+APIs+%C2%B7+FastAPI;MPhil+AI+Candidate+%40+PUCIT;Building+AI+that+ships%2C+not+just+demos" alt="Typing SVG" />
   </a>
 </div>
 
@@ -42,6 +42,7 @@
 ```js
 const hamza = {
   title: "AI Engineer & Backend Developer",
+  experience: "1.5 years building ASP.NET Core Web APIs",
   education: "MPhil AI @ PUCIT (CGPA 3.55)",
   ranked: "1st in BS-IT cohort (CGPA 3.62)",
   location: "Lahore, Pakistan 🇵🇰",
@@ -49,6 +50,7 @@ const hamza = {
   focus: [
     "Computer Vision (YOLO, ViT, Swin)",
     "LLMs, AI Agents & RAG Systems",
+    "Model Training, Fine-tuning, PEFT & LoRA",
     "AI Automation & Workflows",
     "Generative AI (Transformers, GANs)",
     "Secure REST APIs (ASP.NET Core, FastAPI)"
@@ -71,7 +73,7 @@ const hamza = {
 | 🔭 **Working on** | Everest HRM and TeleRadiology at Zin Technologies |
 | 🏫 **Building** | EduCore, a multi-tenant school management system (.NET 10, Next.js) |
 | 📚 **Studying** | MPhil in Artificial Intelligence, PUCIT |
-| 💬 **Ask me about** | LLMs, AI agents, RAG, AI automation, computer vision, PyTorch, ASP.NET Core, Clean Architecture, Okta / RBAC |
+| 💬 **Ask me about** | LLMs, fine-tuning (PEFT / LoRA), AI agents, RAG, AI automation, computer vision, PyTorch, ASP.NET Core Web APIs, Clean Architecture, Okta / RBAC |
 | ⚡ **Fun fact** | I once trained a CycleGAN to turn MRI scans into CT scans |
 
 ### 🎯 What I Do Best
@@ -81,7 +83,8 @@ const hamza = {
 - ⚙️ **AI automation**: workflows that connect LLMs, APIs, email / SMS and business systems to remove manual work
 - 👁️ **Computer vision**: detection, tracking and medical imaging with PyTorch, YOLO and OpenCV
 - 🧠 **Deep learning & GenAI**: Transformers, ViT / Swin, CycleGAN, LSTM / GRU time-series models
-- 🔐 **Secure backends**: Clean Architecture, Okta auth, RBAC, JWT, validation and audit logging
+- 🎛️ **Model training & fine-tuning**: training and adapting models end to end, including parameter-efficient fine-tuning (PEFT, LoRA)
+- 🔐 **ASP.NET Core Web APIs** (1.5 years): secure, scalable REST backends with Clean Architecture, Okta auth, RBAC, JWT, validation and audit logging
 - 📱 **End-to-end products**: ML models wrapped in APIs, dashboards and mobile apps
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
@@ -101,7 +104,7 @@ const hamza = {
 
 ### 🧠 LLMs, Agents & RAG
 
-<img src="https://img.shields.io/badge/LLMs-7b8cff?style=flat&logo=openai&logoColor=white" alt="LLMs" /> <img src="https://img.shields.io/badge/AI%20Agents-8a4fbf?style=flat" alt="AI Agents" /> <img src="https://img.shields.io/badge/RAG-2ecc71?style=flat" alt="RAG" /> <img src="https://img.shields.io/badge/Prompt%20Engineering-e67e22?style=flat" alt="Prompt Engineering" /> <img src="https://img.shields.io/badge/AI%20Automation-0A66C2?style=flat" alt="AI Automation" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Transformers-5b6cff?style=flat" alt="Transformers" /> <img src="https://img.shields.io/badge/Vector%20Search-c0392b?style=flat" alt="Vector Search" /> <img src="https://img.shields.io/badge/CLIP-16a085?style=flat" alt="CLIP" /> <img src="https://img.shields.io/badge/BLIP--2-16a085?style=flat" alt="BLIP-2" />
+<img src="https://img.shields.io/badge/LLMs-7b8cff?style=flat&logo=openai&logoColor=white" alt="LLMs" /> <img src="https://img.shields.io/badge/AI%20Agents-8a4fbf?style=flat" alt="AI Agents" /> <img src="https://img.shields.io/badge/RAG-2ecc71?style=flat" alt="RAG" /> <img src="https://img.shields.io/badge/Prompt%20Engineering-e67e22?style=flat" alt="Prompt Engineering" /> <img src="https://img.shields.io/badge/AI%20Automation-0A66C2?style=flat" alt="AI Automation" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Transformers-5b6cff?style=flat" alt="Transformers" /> <img src="https://img.shields.io/badge/Vector%20Search-c0392b?style=flat" alt="Vector Search" /> <img src="https://img.shields.io/badge/CLIP-16a085?style=flat" alt="CLIP" /> <img src="https://img.shields.io/badge/BLIP--2-16a085?style=flat" alt="BLIP-2" /> <img src="https://img.shields.io/badge/Fine--Tuning-e74c3c?style=flat" alt="Fine-Tuning" /> <img src="https://img.shields.io/badge/PEFT-f39c12?style=flat" alt="PEFT" /> <img src="https://img.shields.io/badge/LoRA-9b59b6?style=flat" alt="LoRA" /> <img src="https://img.shields.io/badge/Model%20Training-2980b9?style=flat" alt="Model Training" /> <img src="https://img.shields.io/badge/Evaluation-7f8c8d?style=flat" alt="Evaluation" />
 
 ### 🔬 AI & Computer Vision
 
@@ -109,7 +112,7 @@ const hamza = {
 
 ### ⚙️ Backend & APIs
 
-<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white" alt="ASP.NET Core" /> <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Flask-444444?style=flat&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/Clean%20Architecture-34495e?style=flat" alt="Clean Architecture" /> <img src="https://img.shields.io/badge/Okta-007DC1?style=flat&logo=okta&logoColor=white" alt="Okta" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white" alt="Stripe" /> <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=twilio&logoColor=white" alt="Twilio" />
+<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white" alt="ASP.NET Core" /> <img src="https://img.shields.io/badge/Web%20APIs-512BD4?style=flat" alt="Web APIs" /> <img src="https://img.shields.io/badge/REST-34495e?style=flat" alt="REST" /> <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Flask-444444?style=flat&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/Clean%20Architecture-34495e?style=flat" alt="Clean Architecture" /> <img src="https://img.shields.io/badge/Okta-007DC1?style=flat&logo=okta&logoColor=white" alt="Okta" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white" alt="Stripe" /> <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=twilio&logoColor=white" alt="Twilio" />
 
 ### 🗄️ Databases
 
