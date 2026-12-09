@@ -35,6 +35,7 @@
   <a href="https://www.linkedin.com/in/mrhamza07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mhamza.aipro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/923071880106"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://hamza-ai-07.github.io/"><img src="https://img.shields.io/badge/Portfolio-hamza--ai--07.github.io-7b8cff?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website of Muhammad Hamza" /></a>
   <a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-5b6cff?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
   <a href="#-experience"><img src="https://img.shields.io/badge/Experience-8a4fbf?style=flat-square" alt="Experience" /></a>
 </div>
