@@ -74,7 +74,7 @@ const hamza = {
 | 🏫 **Building** | EduCore, a multi-tenant school management system (.NET 10, Next.js) |
 | 📚 **Studying** | MPhil in Artificial Intelligence, PUCIT |
 | 💬 **Ask me about** | LLMs, fine-tuning (PEFT / LoRA), AI agents, RAG, AI automation, computer vision, PyTorch, ASP.NET Core Web APIs, Clean Architecture, Okta / RBAC |
-| ⚡ **Fun fact** | I once trained a CycleGAN to turn MRI scans into CT scans |
+| ⚡ **Fun facts** | I once trained a CycleGAN to turn MRI scans into CT scans, and built human activity recognition from smartwatch and mobile sensor data (95%+ accuracy) |
 
 ### 🎯 What I Do Best
 
@@ -157,7 +157,7 @@ const hamza = {
 
 <p align="center"><sub>Cards with a green dot link to open-source code. The purple ones are private (client or research work): happy to walk through a demo on request.</sub></p>
 
-**Also built:** 📈 Sensor-based activity recognition (2.8M samples, RNN / LSTM / GRU / BiLSTM / CNN+LSTM, 95%+ accuracy) · 🏫 EduCore, a multi-tenant school management system with JWT, RBAC and audit log (.NET 10, EF Core, PostgreSQL, Next.js, in progress) · 🖼️ BLIP-2, InstructBLIP and CLIP + GPT-2 captioning notebooks
+**Also built:** 📈 Human activity recognition from smartwatch and mobile sensors (2.8M samples, RNN / LSTM / GRU / BiLSTM / CNN+LSTM, 95%+ accuracy) · 🏫 EduCore, a multi-tenant school management system with JWT, RBAC and audit log (.NET 10, EF Core, PostgreSQL, Next.js, in progress) · 🖼️ BLIP-2, InstructBLIP and CLIP + GPT-2 captioning notebooks
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
