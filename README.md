@@ -193,7 +193,6 @@ const hamza: Engineer = {
   <img src="./assets/activity.svg" alt="Contribution graph, last 6 months" width="100%" />
 </div>
 
-<!-- SNAKE (enable once .github/workflows/snake.yml has run once):
 ## 🐍 Contribution Snake
 <div align="center">
   <picture>
@@ -202,7 +201,6 @@ const hamza: Engineer = {
     <img alt="contribution snake" src="https://raw.githubusercontent.com/Hamza-AI-07/Hamza-AI-07/output/github-snake-dark.svg" />
   </picture>
 </div>
--->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" alt="" />
 
