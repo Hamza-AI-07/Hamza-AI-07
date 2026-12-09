@@ -2,7 +2,7 @@
 
 <!-- ===== Animated waving banner ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Muhammad+Hamza&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI+Engineer+%2F+Software+Engineer&descSize=22&descAlignY=58" alt="Muhammad Hamza banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Muhammad+Hamza&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI+Engineer+%2F+Software+Engineer&descSize=22&descAlignY=58" alt="Muhammad Hamza (Hamza-AI-07): AI Engineer and Software Engineer, Lahore, Pakistan" width="100%" />
 </div>
 
 <!-- ===== Typing animation ===== -->
@@ -13,6 +13,13 @@
 </div>
 
 <br/>
+
+<!-- ===== Plain-text intro (text is what search engines read; images are not) ===== -->
+<p align="center">
+  <b>Muhammad Hamza</b> (<code>Hamza-AI-07</code>) is an <b>AI Engineer and Software Engineer from Lahore, Pakistan</b>,<br/>
+  building <b>LLM applications, AI agents, RAG systems, computer vision models</b> and <b>ASP.NET Core Web APIs</b>.<br/>
+  MPhil in Artificial Intelligence at PUCIT (University of the Punjab).
+</p>
 
 <!-- ===== Badge row ===== -->
 <div align="center">
