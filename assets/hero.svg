@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4a9e"/>
+      <stop offset="1" stop-color="#5b2d86"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7b8cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" rx="12" fill="url(#bg)"/>
+
+  <!-- connections: input(60) -> hidden1(150) -> hidden2(250) -> output(340) -->
+  <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="1">
+    <!-- input to h1 -->
+    <line x1="60" y1="80"  x2="150" y2="60"/><line x1="60" y1="80"  x2="150" y2="130"/><line x1="60" y1="80"  x2="150" y2="200"/><line x1="60" y1="80"  x2="150" y2="250"/>
+    <line x1="60" y1="150" x2="150" y2="60"/><line x1="60" y1="150" x2="150" y2="130"/><line x1="60" y1="150" x2="150" y2="200"/><line x1="60" y1="150" x2="150" y2="250"/>
+    <line x1="60" y1="220" x2="150" y2="60"/><line x1="60" y1="220" x2="150" y2="130"/><line x1="60" y1="220" x2="150" y2="200"/><line x1="60" y1="220" x2="150" y2="250"/>
+    <!-- h1 to h2 -->
+    <line x1="150" y1="60"  x2="250" y2="90"/><line x1="150" y1="60"  x2="250" y2="170"/><line x1="150" y1="60"  x2="250" y2="240"/>
+    <line x1="150" y1="130" x2="250" y2="90"/><line x1="150" y1="130" x2="250" y2="170"/><line x1="150" y1="130" x2="250" y2="240"/>
+    <line x1="150" y1="200" x2="250" y2="90"/><line x1="150" y1="200" x2="250" y2="170"/><line x1="150" y1="200" x2="250" y2="240"/>
+    <line x1="150" y1="250" x2="250" y2="90"/><line x1="150" y1="250" x2="250" y2="170"/><line x1="150" y1="250" x2="250" y2="240"/>
+    <!-- h2 to output -->
+    <line x1="250" y1="90"  x2="340" y2="120"/><line x1="250" y1="90"  x2="340" y2="190"/>
+    <line x1="250" y1="170" x2="340" y2="120"/><line x1="250" y1="170" x2="340" y2="190"/>
+    <line x1="250" y1="240" x2="340" y2="120"/><line x1="250" y1="240" x2="340" y2="190"/>
+  </g>
+
+  <!-- signal pulses travelling through the network -->
+  <g fill="#ffffff">
+    <circle r="3.5">
+      <animateMotion dur="2.4s" repeatCount="indefinite" path="M60,80 L150,130 L250,170 L340,120"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.5">
+      <animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M60,220 L150,200 L250,90 L340,190"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.5">
+      <animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M60,150 L150,60 L250,240 L340,190"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- nodes -->
+  <g fill="#ffffff">
+    <circle cx="60" cy="80" r="9"><animate attributeName="r" values="9;11;9" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="150" r="9"><animate attributeName="r" values="9;11;9" dur="2s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="220" r="9"><animate attributeName="r" values="9;11;9" dur="2s" begin="0.6s" repeatCount="indefinite"/></circle>
+
+    <circle cx="150" cy="60"  r="9" fill="#c7d0ff"><animate attributeName="r" values="9;11;9" dur="2s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="130" r="9" fill="#c7d0ff"><animate attributeName="r" values="9;11;9" dur="2s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="200" r="9" fill="#c7d0ff"><animate attributeName="r" values="9;11;9" dur="2s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="250" r="9" fill="#c7d0ff"><animate attributeName="r" values="9;11;9" dur="2s" begin="1.1s" repeatCount="indefinite"/></circle>
+
+    <circle cx="250" cy="90"  r="9" fill="#e0b8ff"><animate attributeName="r" values="9;11;9" dur="2s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="250" cy="170" r="9" fill="#e0b8ff"><animate attributeName="r" values="9;11;9" dur="2s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="250" cy="240" r="9" fill="#e0b8ff"><animate attributeName="r" values="9;11;9" dur="2s" begin="1s" repeatCount="indefinite"/></circle>
+
+    <circle cx="340" cy="120" r="10" fill="#7dffb2"><animate attributeName="r" values="10;13;10" dur="2s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="340" cy="190" r="10" fill="#7dffb2"><animate attributeName="r" values="10;13;10" dur="2s" begin="1s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <text x="200" y="285" text-anchor="middle" font-family="monospace" font-size="12" fill="#ffffff" fill-opacity="0.8">model.train()</text>
+</svg>
